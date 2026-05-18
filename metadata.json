@@ -1,0 +1,8 @@
+{
+  "name": "TableGenie",
+  "description": "An interactive multiplication table generator and quiz app designed for students to master math in a fun, patient way.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
